@@ -48,15 +48,15 @@ class Magazine extends LibraryItem {
     }
 }
 
-let theHungerGames = new Book("The Hunger Games", 60235, true, "Suzanne Collins", "Dystopian")
-let interstellar = new DVD("Interstellar",91277,false,"Christopher Nolan",169)
-let time = new Magazine("Time",58241,true,"Vol. 57, no. 1","Time USA, LLC")
+let theHungerGames = new Book("The Hunger Games", 60235, true, "Suzanne Collins", "Dystopian");
+let interstellar = new DVD("Interstellar",91277,false,"Christopher Nolan",169);
+let time = new Magazine("Time",58241,true,"Vol. 57, no. 1","Time USA, LLC");
 
-const library = [theHungerGames,interstellar,time]
+const library = [theHungerGames,interstellar,time];
 
 function logItemDetails(item) {
 for (let key in item) {
-    console.log(`${key}: ${item[key]}`)
+    console.log(`${key}: ${item[key]}`);
 }
 } 
 
